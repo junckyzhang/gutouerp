@@ -7,8 +7,8 @@
 	<version>3.6-SNAPSHOT</version>
 	<packaging>jar</packaging>
 
-	<name>jshERP-boot</name>
-	<description>管伊佳ERP</description>
+	<name>骨头erp-backend</name>
+	<description>骨头erp</description>
 
 	<parent>
 		<groupId>org.springframework.boot</groupId>
